@@ -1,0 +1,38 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { SITE } from '@data/site';
+---
+
+<BaseLayout
+  lang="tr"
+  pageKey="about"
+  title="Hakkında — Ataş Capital"
+  description="Aşkın Ataş ve Ataş Capital hakkında. Disiplin, bağımsızlık ve uzun vadeli düşünceye adanmış bir girişimci ve yatırımcı."
+>
+  <section class="page-header">
+    <h1>HAKKINDA</h1>
+    <p>Pratiğin ardındaki hikaye.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="bio-section">
+        <div class="bio-sidebar">
+          <h3>{SITE.founderName}</h3>
+          <div class="divider divider--left"></div>
+          <p class="bio-sidebar__detail">Madrid, İspanya</p>
+          <p class="bio-sidebar__detail" style="margin-top: var(--space-md);">
+            <a href={`mailto:${SITE.email}`} style="color: var(--color-accent);">{SITE.email}</a>
+          </p>
+          <p class="bio-sidebar__detail">
+            <a href={SITE.linkedin} target="_blank" rel="noopener" style="color: var(--color-text-muted);">LinkedIn</a>
+          </p>
+        </div>
+        <div class="content-block" style="max-width: none;">
+          <p>Aşkın Ataş, 15 Ekim 1988'de Türkiye'nin Antalya ilinde doğmuştur ve Ataş Capital'in kurucusudur. Ataş Capital'i kurmadan çok önce, daha çok küçük yaşlarda hayata atılmak zorunda kaldı. Erken yaşlarda başlayan ticaret serüveninde sıfırdan başlayarak pek çok farklı sektörde deneyim edindi. İşin hep girişimcilik tarafında yer aldı; turizm, e-ticaret ve son olarak yazılım alanlarında girişimlerde bulundu. Bu dönem, kurduğu e-ticaret ve yazılım şirketlerinin 2020'de satışıyla kapandı. Girişimcilik yıllarında da borsayla ilgileniyor, piyasayı yakından takip ediyordu; 2020'den itibaren tamamen yatırım tarafına geçerek tam zamanlı bir yatırımcı oldu. Çoğuna göre zor bir başlangıç sayılacak hayatının, gelişmekte olan sektörleri ve şirketleri anlamasını sağladığı için kendini çok şanslı görüyor.</p>
+          <blockquote>"Başkalarının hatalarından dolaylı olarak öğrenmek her zaman en iyisi olsa da, gerçekten akılda kalan dersler, kendimizin de tökezlediği hatalardır."</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -1,0 +1,54 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { SITE } from '@data/site';
+---
+
+<BaseLayout
+  lang="en"
+  pageKey="contact"
+  title="Contact — Ataş Capital"
+  description="Get in touch with Ataş Capital. Inquiries from qualified investors and research collaborators are welcome."
+>
+  <section class="page-header">
+    <h1>CONTACT</h1>
+    <p>We welcome thoughtful correspondence.</p>
+  </section>
+
+  <section class="section">
+    <div class="container--tight">
+      <div class="content-block">
+        <p>Ataş Capital operates on a private, invitation-only basis. However, we welcome inquiries from serious investors, potential research collaborators, and individuals who share our long-term investment philosophy.</p>
+      </div>
+
+      <div style="margin-top: var(--space-2xl);">
+        <div class="contact-info">
+          <div class="contact-info__item">
+            <span class="contact-info__label">Email</span>
+            <a href={`mailto:${SITE.email}`} style="font-size: var(--font-size-lg); color: var(--color-text);">
+              {SITE.email}
+            </a>
+          </div>
+          <div class="contact-info__item" style="margin-top: var(--space-lg);">
+            <span class="contact-info__label">Location</span>
+            <span style="font-size: var(--font-size-md);">Calle Alcala 124 Madrid, Spain</span>
+          </div>
+          <div class="contact-info__item" style="margin-top: var(--space-lg);">
+            <span class="contact-info__label">Social</span>
+            <span style="font-size: var(--font-size-md);">
+              <a href={SITE.linkedin} target="_blank" rel="noopener">LinkedIn</a>
+              {' · '}
+              <a href={SITE.twitter} target="_blank" rel="noopener">X / Twitter</a>
+            </span>
+          </div>
+        </div>
+      </div>
+
+      <div style="margin-top: var(--space-3xl); padding-top: var(--space-xl); border-top: 1px solid var(--color-border);">
+        <p class="text-muted" style="font-size: var(--font-size-sm);">
+          We aim to respond to all substantive inquiries within a reasonable timeframe. Please note that we do not provide investment advice to the general public, and any communication does not constitute an advisory relationship.
+        </p>
+      </div>
+    </div>
+  </section>
+</BaseLayout>
+

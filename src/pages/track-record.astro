@@ -1,0 +1,85 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import PerformanceTable from '@components/PerformanceTable.astro';
+---
+
+<BaseLayout
+  lang="en"
+  pageKey="trackRecord"
+  title="Track Record — Ataş Capital"
+  description="Ataş Capital's investment track record: annual performance, portfolio approach, and current holdings."
+>
+  <section class="page-header">
+    <h1>TRACK RECORD</h1>
+    <p>Performance built on patience, discipline, and conviction.</p>
+  </section>
+
+  <section class="section">
+    <div class="container--narrow">
+      <div class="content-block">
+        <p>Since inception, Ataş Capital has pursued a concentrated, long-term approach to capital allocation. The tables below show our composite portfolio performance against the MSCI ACWI Index, net of all costs. We measure ourselves not by quarterly fluctuations, but by the long-term compounding of intrinsic value.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="heatmap-section">
+        <h3 class="heatmap-section__title">Performance vs. MSCI ACWI</h3>
+        <div class="divider"></div>
+        <PerformanceTable lang="en" />
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section__header">
+        <h2>Portfolio Approach</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <span class="stat-card__value">4–6</span>
+          <span class="stat-card__label">Core Positions</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__value">5+ Years</span>
+          <span class="stat-card__label">Average Holding Period</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__value">Simple</span>
+          <span class="stat-card__label">Analysis Method</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--alt">
+    <div class="container">
+      <div class="section__header">
+        <h2>Investment Universe</h2>
+        <div class="divider"></div>
+        <p>We research businesses the market has not yet recognized — companies with enduring earning power and long-term growth potential, across Turkish and global markets.</p>
+      </div>
+      <div class="grid-3">
+        <div class="holding-card">
+          <span class="holding-card__tag">Turkish Equities</span>
+          <h4>BIST Market</h4>
+          <p>Under-followed and structurally inefficient, the BIST is one of the richest sources of alpha for the patient, independent-minded investor.</p>
+        </div>
+        <div class="holding-card">
+          <span class="holding-card__tag">Global Equities</span>
+          <h4>International Markets</h4>
+          <p>Selective investment in high-quality global businesses with strong growth potential, where price offers a margin of safety relative to intrinsic value.</p>
+        </div>
+        <div class="holding-card">
+          <span class="holding-card__tag">Emerging Sectors</span>
+          <h4>Next-Generation Businesses</h4>
+          <p>Drawing on our experience as an operator, we seek to understand next-generation businesses in emerging fields like e-commerce, software, and technology — where value is not yet reflected in the price.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</BaseLayout>

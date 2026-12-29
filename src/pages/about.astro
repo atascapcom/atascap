@@ -1,0 +1,39 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { SITE } from '@data/site';
+---
+
+<BaseLayout
+  lang="en"
+  pageKey="about"
+  title="About — Ataş Capital"
+  description="About Aşkın Ataş and Ataş Capital. An entrepreneur and investor devoted to discipline, independence, and long-term thinking."
+>
+  <section class="page-header">
+    <h1>ABOUT</h1>
+    <p>The story behind the practice.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="bio-section">
+        <div class="bio-sidebar">
+          <h3>{SITE.founderName}</h3>
+          <div class="divider divider--left"></div>
+          <p class="bio-sidebar__detail">Madrid, Spain</p>
+          <p class="bio-sidebar__detail" style="margin-top: var(--space-md);">
+            <a href={`mailto:${SITE.email}`} style="color: var(--color-accent);">{SITE.email}</a>
+          </p>
+          <p class="bio-sidebar__detail">
+            <a href={SITE.linkedin} target="_blank" rel="noopener" style="color: var(--color-text-muted);">LinkedIn</a>
+          </p>
+        </div>
+        <div class="content-block" style="max-width: none;">
+          <p>Aşkın Ataş was born on 15 October 1988 in Antalya, Turkey, and is the founder of Ataş Capital. Long before founding the firm, he had to make his own way in life from a very young age. Starting from nothing, his journey in commerce began early and carried him across many different sectors. He was always on the entrepreneurial side of business, building ventures in tourism, e-commerce, and ultimately software. That chapter closed in 2020 with the sale of the e-commerce and software businesses he had founded. Even during his entrepreneurial years he was engaged with the stock market and followed it closely; from 2020 onward he moved entirely to the investment side, becoming a full-time investor. He considers himself fortunate that a path many would regard as a difficult start gave him a genuine understanding of emerging sectors and the companies within them.</p>
+
+          <blockquote>"Learning indirectly from the mistakes of others is always preferable — yet the lessons that truly endure are the ones drawn from the mistakes where we stumbled ourselves."</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

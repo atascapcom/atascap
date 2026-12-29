@@ -1,0 +1,38 @@
+---
+import BaseLayout from '@layouts/BaseLayout.astro';
+import { SITE } from '@data/site';
+---
+
+<BaseLayout
+  lang="es"
+  pageKey="about"
+  title="Sobre Nosotros — Ataş Capital"
+  description="Sobre Aşkın Ataş y Ataş Capital. Un emprendedor e inversor dedicado a la disciplina, la independencia y el pensamiento a largo plazo."
+>
+  <section class="page-header">
+    <h1>SOBRE NOSOTROS</h1>
+    <p>La historia detrás de la práctica.</p>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="bio-section">
+        <div class="bio-sidebar">
+          <h3>{SITE.founderName}</h3>
+          <div class="divider divider--left"></div>
+          <p class="bio-sidebar__detail">Madrid, España</p>
+          <p class="bio-sidebar__detail" style="margin-top: var(--space-md);">
+            <a href={`mailto:${SITE.email}`} style="color: var(--color-accent);">{SITE.email}</a>
+          </p>
+          <p class="bio-sidebar__detail">
+            <a href={SITE.linkedin} target="_blank" rel="noopener" style="color: var(--color-text-muted);">LinkedIn</a>
+          </p>
+        </div>
+        <div class="content-block" style="max-width: none;">
+          <p>Aşkın Ataş nació el 15 de octubre de 1988 en Antalya, Turquía, y es el fundador de Ataş Capital. Mucho antes de fundar la firma, tuvo que abrirse camino en la vida desde muy joven. Comenzando desde cero, su andadura en el comercio empezó pronto y lo llevó a través de muchos sectores diferentes. Siempre estuvo en el lado emprendedor de los negocios, levantando proyectos en turismo, comercio electrónico y, finalmente, software. Esa etapa se cerró en 2020 con la venta de las empresas de comercio electrónico y software que había fundado. Ya durante sus años como emprendedor seguía de cerca la bolsa y estaba al tanto de ella; a partir de 2020 se pasó por completo al lado de la inversión, convirtiéndose en inversor a tiempo completo. Considera que ha tenido mucha suerte de que un camino que muchos verían como un comienzo difícil le haya dado una comprensión genuina de los sectores emergentes y de las empresas que los componen.</p>
+          <blockquote>"Aunque aprender indirectamente de los errores de los demás siempre es preferible, las lecciones que de verdad perduran son las que surgen de los errores en los que nosotros mismos tropezamos."</blockquote>
+        </div>
+      </div>
+    </div>
+  </section>
+</BaseLayout>

@@ -24,33 +24,33 @@ export interface PerformanceData {
  */
 export const performanceData: PerformanceData = {
   inceptionYear: 2024,
-  cumulativeReturn: 95.8,
+  cumulativeReturn: 24.6,
   records: [
     {
       year: 2024,
-      annual: 24.3,
+      annual: 32.9,
       months: [
-        { value: 11.2 }, { value: 9.7 },  { value: -14.4 }, { value: 4.0 },
-        { value: 3.7 },  { value: -4.7 }, { value: 5.5 },   { value: 0.0 },
-        { value: 10.6 }, { value: -9.7 }, { value: 12.0 },  { value: -1.8 },
+        { value: 15.5 }, { value: 12.7 }, { value: -16.7 }, { value: 4.3 },
+        { value: 5.2 }, { value: -5.5 }, { value: 6.1 }, { value: -0.6 },
+        { value: 12.2 }, { value: -11.0 }, { value: 14.5 }, { value: -2.0 },
       ],
     },
     {
       year: 2025,
-      annual: 31.8,
+      annual: 42.1,
       months: [
-        { value: 14.1 }, { value: -5.1 }, { value: 17.2 }, { value: 7.7 },
-        { value: -2.2 }, { value: 8.5 },  { value: 7.6 },  { value: 2.8 },
-        { value: -7.5 }, { value: 2.6 },  { value: -9.9 }, { value: -3.9 },
+        { value: 15.8 }, { value: -5.9 }, { value: 18.4 }, { value: 7.8 },
+        { value: -0.4 }, { value: 10.0 }, { value: 10.1 }, { value: 3.0 },
+        { value: -7.5 }, { value: 2.7 }, { value: -9.9 }, { value: -3.9 },
       ],
     },
     {
       year: 2026,
-      annual: 19.5,
+      annual: -34.0,
       months: [
-        { value: 10.0 }, { value: -0.6 }, { value: -6.3 }, { value: 15.3 },
-        { value: 1.1 },  { value: null },  { value: null },  { value: null },
-        { value: null },  { value: null },  { value: null },  { value: null },
+        { value: 9.9 }, { value: -0.7 }, { value: -6.2 }, { value: 15.1 },
+        { value: -2.0 }, { value: 2.0 }, { value: -16.3 }, { value: 0.8 },
+        { value: -18.7 }, { value: -17.4 }, { value: 1.5 }, { value: -2.6 },
       ],
     },
   ],
@@ -62,17 +62,17 @@ export function formatReturn(value: number | null): string {
 }
 
 /* ============================================================
-   Benchmark comparison (MSCI ACWI, net total return, USD)
-   Composite inception 1 January 2024 · figures to 31 May 2026.
-   Fund figures are derived from the monthly series above.
-   Benchmark figures: MSCI ACWI Index (USD) net factsheet,
-   29 May 2026 — VERIFY against the latest factsheet before publishing.
+   Benchmark comparison (BIST 100 Total Return Index, TRY)
+   Composite inception 1 January 2024 · figures to 31 December 2026.
+   Fund figures: time-weighted, from the brokerage statements, in TRY.
+   Benchmark figures: BIST 100 Getiri (XU100_G) closes, dividends
+   included. Keep both sides in the same currency when updating.
    ============================================================ */
 
 export const benchmark = {
-  name: 'MSCI ACWI',
+  name: 'BIST 100',
   inceptionLabel: { en: '1 January 2024', tr: '1 Ocak 2024', es: '1 de enero de 2024' },
-  asOf: { en: '31 May 2026', tr: '31 Mayıs 2026', es: '31 de mayo de 2026' },
+  asOf: { en: '31 December 2026', tr: '31 Aralık 2026', es: '31 de diciembre de 2026' },
 } as const;
 
 export interface ComparisonRow {
@@ -84,11 +84,11 @@ export interface ComparisonRow {
 
 /** Annualized / trailing table — unannualized for periods < 1 year. */
 export const annualizedReturns: ComparisonRow[] = [
-  { key: 'ytd',       fund: 19.5, index: 12.2, annualized: false },
-  { key: 'oneYear',   fund: 17.8, index: 30.3, annualized: false },
-  { key: 'threeYear', fund: null, index: null, annualized: true },
+  { key: 'ytd',       fund: -34.0, index: 6.2, annualized: false },
+  { key: 'oneYear',   fund: -34.0, index: 6.2, annualized: false },
+  { key: 'threeYear', fund: 7.6, index: 18.8, annualized: true },
   { key: 'fiveYear',  fund: null, index: null, annualized: true },
-  { key: 'inception', fund: 32.1, index: 21.8, annualized: true },
+  { key: 'inception', fund: 7.6, index: 18.8, annualized: true },
 ];
 
 export interface CalendarComparison {
@@ -99,13 +99,13 @@ export interface CalendarComparison {
 }
 
 export const calendarReturns: CalendarComparison[] = [
-  { year: 2024, fund: 24.3, index: 17.5 },
-  { year: 2025, fund: 31.8, index: 22.3 },
-  { year: 2026, fund: 19.5, index: 12.2, ytd: true },
+  { year: 2024, fund: 32.9, index: 34.9 },
+  { year: 2025, fund: 42.1, index: 17.0 },
+  { year: 2026, fund: -34.0, index: 6.2 },
 ];
 
 /** Cumulative since inception (compounded, not annualized). */
-export const cumulativeComparison = { fund: 95.8, index: 61.2 };
+export const cumulativeComparison = { fund: 24.6, index: 67.7 };
 
 /** Outperformance vs. the benchmark, in percentage points. */
 export function delta(fund: number | null, index: number | null): number | null {
